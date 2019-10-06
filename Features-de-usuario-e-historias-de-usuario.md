@@ -1,4 +1,4 @@
-# Historias de usuario
+# Features de usuario
 
 ### Administración de la biblioteca
 **Historias de la feature**
