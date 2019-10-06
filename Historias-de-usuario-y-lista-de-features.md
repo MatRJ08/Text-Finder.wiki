@@ -26,4 +26,4 @@
 **Historias de la feature**
 
 11. Yo como usuario quiero abrir el documento donde se encuentra la palabra para visualizar todo el documento.
-1. Yo como usuario quiero que el documento abra justo donde está la búsqueda.
+1. Yo como usuario quiero que el documento abra justo donde está la búsqueda para visualizar el documento completo.
