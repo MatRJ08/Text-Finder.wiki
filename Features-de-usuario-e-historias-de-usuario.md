@@ -28,7 +28,7 @@
 11. Yo como usuario quiero abrir el documento donde se encuentra la palabra para visualizar todo el documento.
 1. Yo como usuario quiero que el documento abra justo donde está la búsqueda para visualizar el documento completo.
 
-##Gui
+## Gui
 **Historia de la feature**
 
 13. Yo como usuario quiero una aplicacion tipo desktop que me permita buscar textos en archivos, para el manejo de busquedas dentro de estos.
