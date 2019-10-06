@@ -1,6 +1,6 @@
 # Features de usuario
 
-### Administración de la biblioteca
+## Administración de la biblioteca
 **Historias de la feature**
 
 1. Yo como usuario quiero que se me permita cargar archivos .txt .pdf y .docx, para poder indizar dichos documentos.
