@@ -31,4 +31,4 @@
 ## Gui
 **Historia de la feature**
 
-13. Yo como usuario quiero una aplicacion tipo desktop que me permita buscar textos en archivos, para el manejo de busquedas dentro de estos.
+13. Yo como usuario quiero una aplicación que me permita buscar textos en archivos, para el manejo de búsquedas dentro de estos.
