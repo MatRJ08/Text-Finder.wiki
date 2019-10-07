@@ -1,1 +1,1 @@
-a
+![](https://github.com/MatRJ08/Text-Finder/blob/master/Criticalidad%20y%20Secuencia.png)
