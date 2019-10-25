@@ -29,3 +29,5 @@
 **Historia de la feature**
 
 10. Yo como usuario quiero una aplicación que me permita buscar textos en archivos, para el manejo de búsquedas dentro de estos.
+
+# Descomposicion de User Stories en tareas
