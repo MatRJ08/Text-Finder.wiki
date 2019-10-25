@@ -12,3 +12,6 @@ Se tuvo que aplicar a datos de tipo String.
 
 ## RadixSort
 > Por medio del uso de este algoritmo se analiza cada uno de los dígitos, Toma el digito menos significante, obteniendo una lista de llaves del 0-9. Se hace un stack del conteo de estos números y se coloca en su debida posición, Luego cambia de digito y vuelve a realizar el proceso.
+
+## Añadir archivos a libreria
+> En primera instancia se usa un FileChooser para seleccionar el archivo que se desea añadir. Despues de saber que archivo desea añadir, lo mueve a una carpeta library que contendra todos los archivos de la libreria. Si el archivo a mover ya existe en la carpeta de la libreria, se actualiza el que ya se encuentra en esta. EL nombre del archivo se guarda en una lista enlazada "listaFiles" para saber quienes se encuentran en la libreria y en un archivo txt, que servira para almacenar la libreria y que esta aparezca cada vez que se inicie la aplicacion.
