@@ -6,3 +6,5 @@
 > Hacer un buen plan de como sera la app, antes desarrollar la implementacion de la solucion y asi no tener que realizar tantos cambios.
 ## Leccion 4
 > Se debe de tener una comunicacion fluida y clara entre los miembros del equipo de trabajo
+## Leccion 5
+> Al usar la libreria poi asegurarse de que todos los jar necesarios esten incluidos y tener cuidado de no meter ejemplos y la documentacion de la misma para no agrandar el tamaño del proyecto
