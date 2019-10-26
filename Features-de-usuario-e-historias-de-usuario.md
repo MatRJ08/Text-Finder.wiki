@@ -35,6 +35,11 @@
 * Permitir al usuario abrir el documento desde la aplicación
 * Mostrar archivo en el lugar de la coincidencia
 
+8. Yo como usuario quiero una aplicación que me permita buscar textos en archivos, para el manejo de búsquedas dentro de estos.
+* Crear FXML
+* Mostrar GUI
+* Crear controller
+
 
 # Features de usuario
 
@@ -44,5 +49,7 @@
   * 3, 4, 6
 * Funciones sobre resultados
   * 5, 7
+*GUI
+  * 10
 
 
