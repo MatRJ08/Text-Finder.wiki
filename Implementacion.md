@@ -1,5 +1,13 @@
 # Descripción de Estructuras de Datos desarrolladas
 
+## Árbol binario de búsqueda
+
+> Estructura de datos que permite almacenar nodos, los cuales tendrán referencia a dos hijos, uno izquierdo y uno derecho, siendo mediante una condición de menor o mayor establecida, el hijo izquierdo menor que el nodo y el hijo derecho mayor que el nodo, y posee un nodo que hace referencia al primer nodo de la lista(root). En los nodos de este árbol se guardan cada palabra de los documentos leídos, el nombre del documento del que provienen las palabras, la cantidad de veces que se repite y un arreglo con los indices de cada una de las repeticiones.
+
+## Lista enlazada
+
+> Estructura de datos que permite almacenar nodos, los cuales tendrán referencia a un nodo siguiente, y posee un nodo que hace referencia al primer nodo de la lista(head). Esta lista almacena tipo object y es utilizada en muchas ocaciones llegando a guardar, listas, arboles, enteros, labels, entre otros.
+
 ## Nodo (Abstracto)
 
 > Estructura de datos que puede almacenar dato tipo object, esto le permite almacenar cualquier tipo de dato. 
@@ -11,14 +19,6 @@
 ## Nodo tipo árbol (Clase hija de Nodo)
 
 > Estructura de datos que permite referenciar a un nodo hijo a la izquierda y otro a la derecha. Es el componente del árbol binario de búsqueda.
-
-## Árbol binario de búsqueda
-
-> Estructura de datos que permite almacenar nodos, los cuales tendrán referencia a dos hijos, uno izquierdo y uno derecho, siendo mediante una condición de menor o mayor establecida, el hijo izquierdo menor que el nodo y el hijo derecho mayor que el nodo, y posee un nodo que hace referencia al primer nodo de la lista(root). En los nodos de este árbol se guardan cada palabra de los documentos leídos, el nombre del documento del que provienen las palabras, la cantidad de veces que se repite y un arreglo con los indices de cada una de las repeticiones.
-
-## Lista enlazada
-
-> Estructura de datos que permite almacenar nodos, los cuales tendrán referencia a un nodo siguiente, y posee un nodo que hace referencia al primer nodo de la lista(head). Esta lista almacena tipo object y es utilizada en muchas ocaciones llegando a guardar, listas, arboles, enteros, labels, entre otros.
 
 ## Word
 
