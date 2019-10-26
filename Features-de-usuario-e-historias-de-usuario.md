@@ -1,33 +1,48 @@
-# Features de usuario
-
-## Administración de la biblioteca
-**Historias de la feature**
+# Historias de usuario
 
 1. Yo como usuario quiero que se me permita agregar documentos .txt .pdf y .docx a mi biblioteca, para poder indizar dichos documentos.
-1. Yo como usuario quiero poder agregar carpetas con documentos para agilizar el tiempo.
-1. Yo como usuario quiero poder modificar y eliminar los archivos de mi biblioteca para poder mantener un orden de estos.
-## Indización de la biblioteca
-**Historia de la feature**
+  * Copiar el archivo a la carpeta de la libreria
+  * Agregar carpetas de archivos
+  * Modificar archivos
+  * Eliminar archivos
+  * Validar formatos .txt .pdf y .docx
+  * Actualizar los archivos visualizados
 
-4. Yo como usuario quiero poder indexar la biblioteca, para agilizar la búsqueda de palabras.
-## Búsqueda de texto
-**Historia de la feature**
+2. Yo como usuario quiero poder indexar la biblioteca, para agilizar la búsqueda de palabras.
+* Crear árbol
+* Guardar en el nodo palabra, repeticiones e indices donde se encuetra
+* Guardar el árbol en una lista para poder hacer referencia a este
 
-5. Yo como usuario quiero poder ingresar una frase y poder buscar la frase completa o cada palabra individual para ver en que archivos se encuentra.
-## Muestra de resultados
-**Historias de la feature**
+3. Yo como usuario quiero poder ingresar una frase y poder buscar en que archivos se encuentra.
+* Buscar por palabras
+* Buscar por frase
 
-6. Yo como usuario quiero poder visualizar extractos de los documentos donde aparece el texto, para obtener un resultado más especifico.
-1. Yo como usuario quiero poder ordenar los resultados por nombre, fecha de creación y tamaño, para poder visualizarlo de una mejor manera.
-1. Yo como usuario quiero que resalte con color la palabra buscada para una mejor visualización.
-## Abrir documento
-**Historia de la feature**
+4. Yo como usuario quiero poder visualizar en que archivos se encuentra la palabra/frase buscada
+* Diferenciar si se busco una palabra o una frase
+* Diferenciar que tipo de archivo es
+* Mostrar archivos
 
-9. Yo como usuario quiero abrir el documento justo donde está la búsqueda para visualizar todo el documento.
+5. Yo como usuario quiero poder visualizar extractos de los documentos donde aparece el texto, para obtener un resultado más especifico.
+* Mostrar texto que rodea la frase/palabra
+* Resaltar de algún color la frase/palabra
 
-## Gui
-**Historia de la feature**
+6. Yo como usuario quiero poder ordenar los resultados por nombre, fecha de creación y tamaño, para poder visualizarlo de una mejor manera.
+* Implementar el quicksort por orden alfabetico segun su nombre
+* Implementar bubble sort por orden de fecha de creacion
+* Implementar radix sort por tamaño de archivo
 
-10. Yo como usuario quiero una aplicación que me permita buscar textos en archivos, para el manejo de búsquedas dentro de estos.
+7. Yo como usuario quiero abrir el documento justo donde está la búsqueda para visualizar todo el documento.
+* Permitir al usuario abrir el documento desde la aplicación
+* Mostrar archivo en el lugar de la coincidencia
 
-# Descomposicion de User Stories en tareas
+
+# Features de usuario
+
+* Manejo de la librería
+  * 1, 2
+* Manejo de busqueda de texto
+  * 3, 4, 6
+* Funciones sobre resultados
+  * 5, 7
+
+
